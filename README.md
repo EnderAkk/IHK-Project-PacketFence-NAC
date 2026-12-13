@@ -24,6 +24,37 @@ Die Umsetzung erfolgte in einer isolierten virtuellen Testumgebung, um Auswirkun
 | Umgebung | Virtuelle Testumgebung |
 | Projektstatus | Abgeschlossen |
 
+## Projektdokumentation
+
+Die vollständige Projektdokumentation ist in acht technische und organisatorische Teilbereiche gegliedert.
+
+| Nr. | Dokumentationsbereich | Inhalt |
+|---|---|---|
+| 01 | [Project Planning](./01-Project-Planning/README.md) | Projektplanung, Anforderungsanalyse und Zeitplanung |
+| 02 | [Network Architecture](./02-Network-Architecture/README.md) | Netzwerkarchitektur, VLAN-Segmentierung und Sicherheitskonzept |
+| 03 | [Virtual Infrastructure](./03-Virtual-Infrastructure/README.md) | Hyper-V, SCVMM, Windows Server und virtuelle Testumgebung |
+| 04 | [PacketFence Implementation](./04-PacketFence-Implementation/README.md) | Installation, Konfiguration, DHCP und rollenbasierte Zugriffskontrolle |
+| 05 | [Testing and Validation](./05-Testing-and-Validation/README.md) | Funktionstests, Authentifizierung und Validierung |
+| 06 | [Troubleshooting](./06-Troubleshooting/README.md) | Fehleranalyse, infrastrukturelle Einschränkungen und technische Entscheidungen |
+| 07 | [Project Conclusion](./07-Project-Conclusion/README.md) | Soll-Ist-Vergleich, Projektabschluss und Lessons Learned |
+| 08 | [User Documentation](./08-User-Documentation/README.md) | Anwenderdokumentation und administrative Arbeitsabläufe |
+
+## Technische Nachweise
+
+Die Projektdokumentation wird durch sechs ausgewählte Originalscreenshots aus der praktischen Projektumsetzung im April 2025 ergänzt.
+
+Die Aufnahmen dokumentieren unter anderem:
+
+- Installation der Active-Directory-Domänendienste
+- Konfiguration der PacketFence-Benutzerrollen
+- Captive-Portal-Authentifizierung
+- Erfolgreiche Rollenzuweisung
+- Aufgetretene Installationsprobleme
+- Zentrale Rollenverwaltung
+
+[Zum Bildmaterial und den technischen Nachweisen](./assets/)
+
+
 ## Projektziele
 
 - Verbesserung der Netzwerksicherheit
