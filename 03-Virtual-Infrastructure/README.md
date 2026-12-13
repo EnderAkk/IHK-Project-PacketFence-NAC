@@ -156,4 +156,12 @@ Eine produktive Einführung hätte weitere Funktionstests und eine umfassende Va
 
 ---
 
+## Originalscreenshots der Implementierung
+
+### Installation der Active-Directory-Domänendienste
+
+![Active Directory Installation](../assets/active-directory-installation.png)
+
+*Originalaufnahme aus dem IHK-Abschlussprojekt 2025: Installation der Active-Directory-Domänendienste innerhalb der virtuellen Testumgebung.*
+
 [Zurück zur Projektübersicht](../README.md)
