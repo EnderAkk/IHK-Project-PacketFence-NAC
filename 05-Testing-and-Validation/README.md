@@ -218,4 +218,20 @@ Eine vollständige Freigabe für den produktiven Einsatz lässt sich aus den dur
 
 ---
 
+## Originalscreenshots der Funktionstests
+
+### Captive Portal – Anmeldung
+
+![Captive Portal Login](../assets/captive-portal-login.png)
+
+*Originalaufnahme aus dem IHK-Abschlussprojekt 2025: Anmeldeoberfläche des PacketFence Captive Portals zur Benutzerauthentifizierung.*
+
+### Captive Portal – Erfolgreiche Authentifizierung
+
+![Captive Portal Success](../assets/captive-portal-success.png)
+
+*Originalaufnahme aus dem IHK-Abschlussprojekt 2025: Erfolgreiche Benutzerauthentifizierung und rollenbasierte Zuordnung innerhalb der Testumgebung.*
+
+Die erfolgreiche Authentifizierung und Rollenzuordnung wurden überprüft. Die automatische VLAN-Umschaltung und die vollständige Durchsetzung der vorgesehenen Netzwerkberechtigungen wurden hingegen nicht abschließend validiert.
+
 [Zurück zur Projektübersicht](../README.md)
