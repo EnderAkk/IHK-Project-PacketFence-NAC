@@ -177,4 +177,12 @@ Eine alternative Umsetzung über Private VLANs wurde theoretisch geprüft, jedoc
 
 ---
 
+## Originalscreenshots der Implementierung
+
+### Konfiguration der Benutzerrollen
+
+![PacketFence Role Assignment](../assets/role-assignment.png)
+
+*Originalaufnahme aus dem IHK-Abschlussprojekt 2025: Konfiguration der rollenbasierten Netzwerkzugriffskontrolle innerhalb von PacketFence.*
+
 [Zurück zur Projektübersicht](../README.md)
