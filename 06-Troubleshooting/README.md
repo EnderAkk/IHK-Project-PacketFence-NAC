@@ -171,4 +171,14 @@ Aus der technischen Herausforderung ergeben sich folgende Erkenntnisse:
 
 ---
 
+## Originalscreenshots zum Troubleshooting
+
+### Debian-Mirror-Fehler während der Installation
+
+![Debian Mirror Error](../assets/debian-mirror-error.png)
+
+*Originalaufnahme aus dem IHK-Abschlussprojekt 2025: Aufgetretener Fehler bei der Einbindung eines Debian-Paketspiegels während der Installation des PacketFence-Servers.*
+
+Die Aufnahme dokumentiert eine technische Herausforderung während der Bereitstellung des Linux-basierten PacketFence-Servers und ergänzt die Dokumentation der während des Projekts aufgetretenen Installationsprobleme.
+
 [Zurück zur Projektübersicht](../README.md)
