@@ -213,4 +213,14 @@ Die Anleitung stellt daher keine vollständige Betriebsdokumentation für eine p
 
 **Grundlage:** Anwenderdokumentation des IHK-Abschlussprojekts 2025
 
+## Originalscreenshots der Administrationsoberfläche
+
+### Zentrale Rollenverwaltung
+
+![PacketFence Role Management](../assets/role-management.png)
+
+*Originalaufnahme aus dem IHK-Abschlussprojekt 2025: Zentrale Verwaltung der Benutzerrollen innerhalb der PacketFence-Administrationsoberfläche.*
+
+Die Rollenverwaltung ermöglicht es IT-Administratoren, unterschiedliche Netzwerkrollen zentral zu erstellen, zu bearbeiten und zu verwalten.
+
 [Zurück zur Projektübersicht](../README.md)
